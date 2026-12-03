@@ -1,0 +1,9 @@
+name: Runner check
+on:
+  push:
+    branches: [diag]
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - run: sw_vers && xcodebuild -version | head -1
